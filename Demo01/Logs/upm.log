@@ -1,0 +1,28 @@
+[2026-11-17T01:36:11.523Z][INFO] Command-line: 'C:\\Program Files\\Unity\\Hub\\Editor\\6000.6.7f1\\Editor\\Data\\Resources\\PackageManager\\Server\\UnityPackageManager.exe' server -s 30624 --ipc-path Unity-Upm-30624 -l 2 --log-file E:\\Unity_\\Demo01/Logs/upm.log
+[2026-11-17T01:36:11.579Z][INFO] IPC server started (IPC path=Unity-Upm-30624).
+[2026-11-17T01:36:11.579Z][INFO] Hint: To connect to this UPM instance, launch Unity with the command-line parameter -upmIpcPath Upm-30624.
+[2026-11-17T01:36:22.206Z][INFO] project:list-packages <-- Request received
+params: {}
+[2026-11-17T01:36:22.863Z][INFO] project:list-packages --> 200 (657 ms)
+[2026-11-17T01:36:22.893Z][INFO] project:list-packages <-- Request received
+params: {}
+[2026-11-17T01:36:22.912Z][INFO] config:project:get-registries <-- Request received
+params: {}
+[2026-11-17T01:36:22.922Z][INFO] config:project:get-registries --> 200 (10 ms)
+[2026-11-17T01:36:23.117Z][INFO] project:list-packages --> 200 (224 ms)
+[2026-11-17T01:36:34.102Z][INFO] project:list-packages <-- Request received
+params: {}
+[2026-11-17T01:36:34.323Z][INFO] project:list-packages <-- Request received
+params: {}
+[2026-11-17T01:36:34.616Z][INFO] config:project:get-registries <-- Request received
+params: {}
+[2026-11-17T01:36:34.623Z][INFO] project:list-packages --> 200 (521 ms)
+[2026-11-17T01:36:34.626Z][INFO] config:project:get-registries --> 200 (10 ms)
+[2026-11-17T01:36:34.643Z][INFO] project:list-packages --> 200 (320 ms)
+[2026-11-17T01:36:38.158Z][INFO] project:list-packages <-- Request received
+params: {}
+[2026-11-17T01:36:38.283Z][INFO] project:list-packages --> 200 (125 ms)
+[2026-11-17T01:36:41.728Z][INFO] project:list-packages <-- Request received
+params: {}
+[2026-11-17T01:36:43.110Z][INFO] project:list-packages --> 200 (1382 ms)
+[2026-11-17T02:14:11.784Z][INFO] Shutting down UnityPackageManager.exe: parent process [30624] is no longer running.
